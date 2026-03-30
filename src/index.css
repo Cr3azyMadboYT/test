@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 228 20% 6%;
+    --foreground: 210 40% 96%;
+
+    --card: 225 18% 10%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 225 18% 10%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 252 90% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 225 18% 15%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 225 15% 14%;
+    --muted-foreground: 220 10% 55%;
+
+    --accent: 200 100% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 225 15% 18%;
+    --input: 225 15% 18%;
+    --ring: 252 90% 65%;
+
+    --radius: 1rem;
+
+    --neon-purple: 270 90% 60%;
+    --neon-blue: 210 100% 60%;
+    --neon-glow: 252 90% 65%;
+    --gradient-primary: linear-gradient(135deg, hsl(252, 90%, 65%), hsl(200, 100%, 55%));
+    --gradient-card: linear-gradient(145deg, hsl(225, 18%, 12%), hsl(225, 18%, 8%));
+    --shadow-neon: 0 0 20px hsl(252 90% 65% / 0.3);
+    --shadow-neon-strong: 0 0 30px hsl(252 90% 65% / 0.5);
+
+    --font-heading: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overscroll-behavior-y: contain;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-primary);
+  }
+
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+
+  .shadow-neon {
+    box-shadow: var(--shadow-neon);
+  }
+
+  .shadow-neon-strong {
+    box-shadow: var(--shadow-neon-strong);
+  }
+
+  .card-gradient {
+    background-image: var(--gradient-card);
+  }
+
+  .glass {
+    @apply bg-card/80 backdrop-blur-xl border border-border/50;
+  }
+
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .safe-pb {
+    padding-bottom: calc(4rem + var(--safe-area-bottom, 0px));
+  }
+}

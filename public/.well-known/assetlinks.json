@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.cefaci.app",
+      "sha256_cert_fingerprints": [
+        "38:0F:E8:0C:FE:8A:75:F6:AB:54:3E:94:2C:0C:D1:2F:13:BA:D0:10:75:C9:2F:CA:16:AA:76:E2:6C:5A:9B:15"
+      ]
+    }
+  }
+]

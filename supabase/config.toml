@@ -1,0 +1,4 @@
+project_id = "nwhkotffmywccjhwpdbm"
+
+[functions.send-manual-push]
+verify_jwt = false

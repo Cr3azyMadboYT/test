@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "396343640444",
+    "project_id": "cefaci-d1754",
+    "storage_bucket": "cefaci-d1754.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:396343640444:android:53855837dd30ed1c8f64f9",
+        "android_client_info": {
+          "package_name": "com.cefaci.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgCP9WemhwvwHEQYR8aLsO5pMwx9fn614"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
